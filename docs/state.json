@@ -407,6 +407,10 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/edital_15_resultado_preliminar-ret-1": {
       "status": "skip:selecao de pessoal/pos",
       "at": "2026-11-25T20:24:34.971741+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/subsequente_-_gabarito_definitivo_2027-1_-_prova_titular_-_ifsc_assinado": {
+      "status": "no_match",
+      "at": "2026-11-29T19:02:26.145475+00:00"
     }
   },
   "items": [

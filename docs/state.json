@@ -423,6 +423,14 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/integrado_-_gabarito_preliminar_2027-1_-_prova_titular_-_ifsc_assinado": {
       "status": "skip:integrado (url)",
       "at": "2026-11-30T23:56:59.727594+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital-27_deing_2027_1-ordem-de-inscricao-tec-sub-": {
+      "status": "match",
+      "at": "2026-12-04T19:38:31.386558+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital-28_deing_2027_1-ordem-de-inscricao-tec-concomitante-2-": {
+      "status": "no_match",
+      "at": "2026-12-04T19:38:35.977876+00:00"
     }
   },
   "items": [
@@ -473,6 +481,12 @@
       "title": "[FIC] Edital 24/DEING/2026/2 - Tubarão: tecnologia",
       "description": "Edital 24/DEING/2026/2 (FIC) - Tubarão\n- Tubarão: Tubarão h ttps://limesurvey.ifsc.edu.br/index.php/724476?lang=pt-BR\n- Tubarão: Curso Vagas totais Turno Período Carga Horária Pré-requisitos Programação\n- Tubarão: Programação Básica em ADVPL 40 Noturno (presencial) De outubro a dezembro de 2026 40 horas Idade mínima de 16 anos e noções básicas de informática\nInscrições (primeiro período de datas do edital): 07/10 a 27/10/2026. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
       "found": "2026-11-17T22:01:35.129220+00:00"
+    },
+    {
+      "url": "https://www.ifsc.edu.br/documents/d/ingresso/edital-27_deing_2027_1-ordem-de-inscricao-tec-sub-",
+      "title": "[Técnico] Edital 27/DEING/2017/1 - Criciúma: tecnologia",
+      "description": "Edital 27/DEING/2017/1 (Técnico) - Criciúma\n- Criciúma: Criciúma https://limesurvey.ifsc.edu.br/index.php/319479?lang=pt\n- Criciúma: Técnico Subsequente em Eletrotécnica Noturno 4 semestres 45 22 3 1 1 7 3 0 1 7 Técnico Subsequente em Informática para Internet Curso a distância 3 semestres 80 40 5 1 2 12 5 0 2 1\nInscrições (primeiro período de datas do edital): 07/12/2026 a 12/01/2027. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
+      "found": "2026-12-04T19:38:31.385389+00:00"
     }
   ]
 }

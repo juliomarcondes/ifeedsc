@@ -431,6 +431,18 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/edital-28_deing_2027_1-ordem-de-inscricao-tec-concomitante-2-": {
       "status": "no_match",
       "at": "2026-12-04T19:38:35.977876+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_02_2027_1_mppr_resultados_final": {
+      "status": "no_match",
+      "at": "2026-12-08T01:26:31.413672+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_03_2027_1_mpsee_resultado_final": {
+      "status": "no_match",
+      "at": "2026-12-08T01:26:32.695457+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/resultado_etapa2_orientacoes_2027": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-08T01:26:34.126763+00:00"
     }
   },
   "items": [

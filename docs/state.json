@@ -443,6 +443,14 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/resultado_etapa2_orientacoes_2027": {
       "status": "skip:selecao de pessoal/pos",
       "at": "2026-12-08T01:26:34.126763+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/resposta_oficial_-_recursos_vest_assinado-1-": {
+      "status": "no_match",
+      "at": "2026-12-08T22:15:08.209254+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/vestibular_-_gabarito_definitivo_2027-1_-_prova_titular_-_ifsc_assinado": {
+      "status": "no_match",
+      "at": "2026-12-08T22:15:09.530448+00:00"
     }
   },
   "items": [

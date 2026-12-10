@@ -451,6 +451,14 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/vestibular_-_gabarito_definitivo_2027-1_-_prova_titular_-_ifsc_assinado": {
       "status": "no_match",
       "at": "2026-12-08T22:15:09.530448+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/resposta_oficial_-_recursos_int_assinado-1": {
+      "status": "skip:integrado (url)",
+      "at": "2026-12-10T01:20:57.038422+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/integrado_-_gabarito_definitivo_2027-1_-_prova_titular_-_ifsc_assinado": {
+      "status": "skip:integrado (url)",
+      "at": "2026-12-10T01:20:57.960769+00:00"
     }
   },
   "items": [

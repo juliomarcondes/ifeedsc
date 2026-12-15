@@ -459,6 +459,18 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/integrado_-_gabarito_definitivo_2027-1_-_prova_titular_-_ifsc_assinado": {
       "status": "skip:integrado (url)",
       "at": "2026-12-10T01:20:57.960769+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_01_2027_1_resultado_final-1": {
+      "status": "no_match",
+      "at": "2026-12-15T08:21:50.042695+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_18_resultado_preliminar": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-15T08:21:51.494791+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_19_resultado_preliminar": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-15T08:21:53.142827+00:00"
     }
   },
   "items": [

@@ -471,6 +471,22 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/edital_19_resultado_preliminar": {
       "status": "skip:selecao de pessoal/pos",
       "at": "2026-12-15T08:21:53.142827+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_23_lista_sorteio_continente": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-16T04:57:39.750646+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_24_lista_sorteio_continente": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-16T04:57:43.190500+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_25_lista_sorteio_florianopolis_centro": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-16T04:57:48.067742+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_26_lista_sorteio_palhoca": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-16T04:57:49.650142+00:00"
     }
   },
   "items": [

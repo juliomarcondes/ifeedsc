@@ -487,6 +487,30 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/edital_26_lista_sorteio_palhoca": {
       "status": "skip:selecao de pessoal/pos",
       "at": "2026-12-16T04:57:49.650142+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital-29_deing_2027_1-reopcao-tec-integrados": {
+      "status": "skip:integrado (url)",
+      "at": "2026-12-17T17:07:38.666860+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital-30_deing_2027_1-qualificacao-profissional-ordem-de-inscricao-1-": {
+      "status": "no_match",
+      "at": "2026-12-17T17:07:40.926390+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/_edital-31_deing_2027_1-idiomas-ordem-de-inscricao-1-": {
+      "status": "no_match",
+      "at": "2026-12-17T17:07:43.120720+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital-32_deing_2027_1-qualificacao-profissional-sorteio-2-": {
+      "status": "match",
+      "at": "2026-12-17T17:07:45.433624+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/_edital-33_deing_2027_1-idiomas-sorteio-2-": {
+      "status": "match",
+      "at": "2026-12-17T17:07:47.948188+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital-34_deing_2027_1-qualificacao-profissional-finta-1-": {
+      "status": "no_match",
+      "at": "2026-12-17T17:07:50.101089+00:00"
     }
   },
   "items": [
@@ -543,6 +567,18 @@
       "title": "[Técnico] Edital 27/DEING/2017/1 - Criciúma: tecnologia",
       "description": "Edital 27/DEING/2017/1 (Técnico) - Criciúma\n- Criciúma: Criciúma https://limesurvey.ifsc.edu.br/index.php/319479?lang=pt\n- Criciúma: Técnico Subsequente em Eletrotécnica Noturno 4 semestres 45 22 3 1 1 7 3 0 1 7 Técnico Subsequente em Informática para Internet Curso a distância 3 semestres 80 40 5 1 2 12 5 0 2 1\nInscrições (primeiro período de datas do edital): 07/12/2026 a 12/01/2027. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
       "found": "2026-12-04T19:38:31.385389+00:00"
+    },
+    {
+      "url": "https://www.ifsc.edu.br/documents/d/ingresso/edital-32_deing_2027_1-qualificacao-profissional-sorteio-2-",
+      "title": "[FIC] Edital 32/DEING/2027/1 - Criciúma: tecnologia",
+      "description": "Edital 32/DEING/2027/1 (FIC) - Criciúma\n- Criciúma: Criciúma https://limesurvey.ifsc.edu.br/index.php/294441?lang=pt-BR\n- Criciúma: Autodesk REVIT - Plataforma BIM na Construção Civil¹ Curso a distância De fevereiro de 2027 a julho de 2027 80 25 O candidato deve ter concluído o primeiro ano do Ensino Médio, ou \nInscrições (primeiro período de datas do edital): 18/12/2026 a 04/02/2027. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
+      "found": "2026-12-17T17:07:45.432880+00:00"
+    },
+    {
+      "url": "https://www.ifsc.edu.br/documents/d/ingresso/_edital-33_deing_2027_1-idiomas-sorteio-2-",
+      "title": "[FIC] Edital 33/DEING/2027/1 - Criciúma, Tubarão: tecnologia",
+      "description": "Edital 33/DEING/2027/1 (FIC) - Criciúma, Tubarão\n- Criciúma: Criciúma https://limesurvey.ifsc.edu.br/index.php/294441?lang=pt-BR\n- Tubarão: Tubarão https://limesurvey.ifsc.edu.br/index.php/985892?lang=pt-BR\n- Tubarão: Tubarão Conversação em Espanhol Noturno De março de 2027 a julho de 2027 45 20 Nível intermediário de Espanhol e Ensino Fundamental completo. Link para o teste de nivelamento: http\nInscrições (primeiro período de datas do edital): 18/12/2026 a 04/02/2027. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
+      "found": "2026-12-17T17:07:47.947375+00:00"
     }
   ]
 }

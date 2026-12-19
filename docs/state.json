@@ -511,6 +511,42 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/edital-34_deing_2027_1-qualificacao-profissional-finta-1-": {
       "status": "no_match",
       "at": "2026-12-17T17:07:50.101089+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital-35_deing_2027_1-cadastro-de-reserva-graduacao": {
+      "status": "match",
+      "at": "2026-12-19T15:43:20.539109+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital-32_deing_2027_1-qualificacao-profissional-sorteio-1-retificacao-1-pdf": {
+      "status": "match",
+      "at": "2026-12-19T15:43:23.198293+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_13_resultado_final_biologia": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-19T15:43:24.590508+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_13_resultado_final_fisica": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-19T15:43:25.809687+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_13_resultado_final_matematica": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-19T15:43:27.103774+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_13_resultado_final_quimica": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-19T15:43:28.306053+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_14_resultado_final": {
+      "status": "skip:nao e PDF",
+      "at": "2026-12-19T15:43:29.651395+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_15_resultado_final": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-19T15:43:30.944414+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_17_resultado_final": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-19T15:43:32.152477+00:00"
     }
   },
   "items": [
@@ -579,6 +615,18 @@
       "title": "[FIC] Edital 33/DEING/2027/1 - Criciúma, Tubarão: tecnologia",
       "description": "Edital 33/DEING/2027/1 (FIC) - Criciúma, Tubarão\n- Criciúma: Criciúma https://limesurvey.ifsc.edu.br/index.php/294441?lang=pt-BR\n- Tubarão: Tubarão https://limesurvey.ifsc.edu.br/index.php/985892?lang=pt-BR\n- Tubarão: Tubarão Conversação em Espanhol Noturno De março de 2027 a julho de 2027 45 20 Nível intermediário de Espanhol e Ensino Fundamental completo. Link para o teste de nivelamento: http\nInscrições (primeiro período de datas do edital): 18/12/2026 a 04/02/2027. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
       "found": "2026-12-17T17:07:47.947375+00:00"
+    },
+    {
+      "url": "https://www.ifsc.edu.br/documents/d/ingresso/edital-35_deing_2027_1-cadastro-de-reserva-graduacao",
+      "title": "[Curso] Edital 35/DEING/2027/1 - Criciúma, Tubarão: tecnologia",
+      "description": "Edital 35/DEING/2027/1 (Curso) - Criciúma, Tubarão\n- Criciúma: Criciúma https://limesurvey.ifsc.edu.br/index.php/637925?lang=pt-BR\n- Tubarão: Tubarão https://limesurvey.ifsc.edu.br/index.php/367985?lang=pt-BR\n- Tubarão: CST em Análise e Desenvolvimento de Sistemas Noturno 6 semestres CR\nInscrições (primeiro período de datas do edital): 21/12/2026 a 21/01/2027. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
+      "found": "2026-12-19T15:43:20.538275+00:00"
+    },
+    {
+      "url": "https://www.ifsc.edu.br/documents/d/ingresso/edital-32_deing_2027_1-qualificacao-profissional-sorteio-1-retificacao-1-pdf",
+      "title": "[FIC] Edital 32/DEING/2027/1 - Criciúma: tecnologia",
+      "description": "Edital 32/DEING/2027/1 (FIC) - Criciúma\n- Criciúma: Criciúma https://limesurvey.ifsc.edu.br/index.php/294441?lang=pt-BR\n- Criciúma: Autodesk REVIT - Plataforma BIM na Construção Civil¹ Curso a distância De fevereiro de 2027 a julho de 2027 80 25 O candidato deve ter concluído o primeiro ano do Ensino Médio, ou \nInscrições (primeiro período de datas do edital): 18/12/2026 a 04/02/2027. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
+      "found": "2026-12-19T15:43:23.197461+00:00"
     }
   ]
 }

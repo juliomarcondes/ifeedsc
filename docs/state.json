@@ -547,6 +547,18 @@
     "https://www.ifsc.edu.br/documents/d/ingresso/edital_17_resultado_final": {
       "status": "skip:selecao de pessoal/pos",
       "at": "2026-12-19T15:43:32.152477+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital-32_deing_2027_1-qualificacao-profissional-sorteio-2-retificacao-pdf": {
+      "status": "match",
+      "at": "2026-12-21T20:06:10.803699+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_18_resultado_final": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-21T20:06:11.898328+00:00"
+    },
+    "https://www.ifsc.edu.br/documents/d/ingresso/edital_19_resultado_final": {
+      "status": "skip:selecao de pessoal/pos",
+      "at": "2026-12-21T20:06:12.892139+00:00"
     }
   },
   "items": [
@@ -627,6 +639,12 @@
       "title": "[FIC] Edital 32/DEING/2027/1 - Criciúma: tecnologia",
       "description": "Edital 32/DEING/2027/1 (FIC) - Criciúma\n- Criciúma: Criciúma https://limesurvey.ifsc.edu.br/index.php/294441?lang=pt-BR\n- Criciúma: Autodesk REVIT - Plataforma BIM na Construção Civil¹ Curso a distância De fevereiro de 2027 a julho de 2027 80 25 O candidato deve ter concluído o primeiro ano do Ensino Médio, ou \nInscrições (primeiro período de datas do edital): 18/12/2026 a 04/02/2027. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
       "found": "2026-12-19T15:43:23.197461+00:00"
+    },
+    {
+      "url": "https://www.ifsc.edu.br/documents/d/ingresso/edital-32_deing_2027_1-qualificacao-profissional-sorteio-2-retificacao-pdf",
+      "title": "[FIC] Edital 32/DEING/2027/1 - Criciúma: tecnologia",
+      "description": "Edital 32/DEING/2027/1 (FIC) - Criciúma\n- Criciúma: Criciúma https://limesurvey.ifsc.edu.br/index.php/294441?lang=pt-BR\n- Criciúma: Autodesk REVIT - Plataforma BIM na Construção Civil¹ Curso a distância De fevereiro de 2027 a julho de 2027 80 25 O candidato deve ter concluído o primeiro ano do Ensino Médio, ou \nInscrições (primeiro período de datas do edital): 18/12/2026 a 04/02/2027. Confira no PDF.\nInscrição: https://sistemadeingresso.ifsc.edu.br/",
+      "found": "2026-12-21T20:06:10.802913+00:00"
     }
   ]
 }
